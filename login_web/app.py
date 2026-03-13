@@ -15,7 +15,7 @@ CORS(app)
 # -------------------------------
 # MongoDB Connection
 # -------------------------------
-database = MongoClient("mongodb+srv://arunpandi9794:arun_17_05@cluster0.q1ixhxq.mongodb.net/?appName=Cluster0")
+database = MongoClient("")  #  <----    your mondodb url
 
 users_db = database["login_users_list"]
 user_collection = users_db["user_data"]
@@ -139,4 +139,5 @@ def profile(user_id):
 # Run Server
 # -------------------------------
 if __name__ == "__main__":
+
     app.run(debug=True)
